@@ -1,0 +1,2 @@
+/api/*  https://resqgrid-backend-uw99.onrender.com/api/:splat  200
+/*      /index.html  200
