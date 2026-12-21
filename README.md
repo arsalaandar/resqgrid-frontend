@@ -4,7 +4,7 @@ React + TypeScript web client for the [ResQGrid API](https://github.com/arsalaan
 
 > **Disclaimer:** ResQGrid is a demonstration project and is not affiliated with any government body. In an emergency, call 112.
 
-**Live:** `https://resqgrid-frontend-seven.vercel.app/` (the API runs on AWS; see the [backend README](https://github.com/arsalaandar/resqgrid-backend#production-deployment-aws)).
+**Live:** [resqgrid.vercel.app](https://resqgrid.vercel.app) (the API runs on AWS; see the [backend README](https://github.com/arsalaandar/resqgrid-backend#production-deployment-aws)).
 
 ## Tech
 
